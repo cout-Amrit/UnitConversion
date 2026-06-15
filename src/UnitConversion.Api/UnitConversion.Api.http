@@ -1,0 +1,97 @@
+@UnitConversion.Api_HostAddress = http://localhost:5029
+
+### Length: Meter to Feet
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 100,
+  "fromUnit": "meter",
+  "toUnit": "feet"
+}
+
+###
+
+### Length: Kilometer to Meter
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 1,
+  "fromUnit": "kilometer",
+  "toUnit": "meter"
+}
+
+###
+
+### Weight: Kilogram to Pound
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 1,
+  "fromUnit": "kilogram",
+  "toUnit": "pound"
+}
+
+###
+
+### Temperature: Celsius to Fahrenheit
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 0,
+  "fromUnit": "celsius",
+  "toUnit": "fahrenheit"
+}
+
+###
+
+### Temperature: Kelvin to Fahrenheit
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 273.15,
+  "fromUnit": "kelvin",
+  "toUnit": "fahrenheit"
+}
+
+###
+
+### Same Unit Conversion
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 50,
+  "fromUnit": "meter",
+  "toUnit": "meter"
+}
+
+###
+
+### Invalid Unit
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 100,
+  "fromUnit": "abc",
+  "toUnit": "meter"
+}
+
+###
+
+### Cross Category Conversion
+POST {{UnitConversion.Api_HostAddress}}/api/v1/conversions
+Content-Type: application/json
+
+{
+  "value": 100,
+  "fromUnit": "meter",
+  "toUnit": "kilogram"
+}
+
+###
